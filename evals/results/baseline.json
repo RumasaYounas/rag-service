@@ -1,0 +1,350 @@
+{
+  "tag": "baseline",
+  "config": {
+    "chunk_size": 800,
+    "chunk_overlap": 120,
+    "k": 5,
+    "similarity_threshold": 0.25,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": "gemini-3.5-flash-lite"
+  },
+  "summary": {
+    "n_questions": 30,
+    "n_answerable": 24,
+    "n_unanswerable": 6,
+    "hit_at_k": 1.0,
+    "recall_at_k": 1.0,
+    "mrr": 1.0,
+    "latency_ms_median": 10362.45,
+    "faithfulness": 1.0,
+    "correctness": 1.0,
+    "false_refusal_rate": 0.125,
+    "unanswerable_refusal_rate": 1.0
+  },
+  "rows": [
+    {
+      "id": "q001",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "A firewall monitors incoming and outgoing network traffic [1].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 13365.4
+    },
+    {
+      "id": "q002",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "Antivirus software might fail to stop a brand-new virus because it may not be able to detect new or unknown viruses [3][4].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 11987.1
+    },
+    {
+      "id": "q003",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "An Intrusion Prevention System (IPS) observes network activities, identifies suspicious activities, and can automatically stop any activity that might damage the company's system [1]. It can detect and stop potential cyber-attacks and unauthorized access attempts, such as someone trying to attack the company's database through a security loophole [1][2].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12256.7
+    },
+    {
+      "id": "q004",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The purpose of access control is to grant permission to specific individuals to access specific data, ensuring that employees can only access the data required for their work [1]. It identifies users through usernames and passwords, provides different access rights for different employees, allows extra security with multi-factor authentication (MFA), and prevents unauthorized employees from accessing confidential information [1]. \n\nRegarding financial data, the assignment notes that organizations store sensitive information in online databases, such as the personal data of employees like bank accounts, salaries, or other financial information, which needs to be protected from hackers, malware, viruses, and other unauthorized persons [3].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 13567.3
+    },
+    {
+      "id": "q005",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "If someone steals an encrypted company database, they cannot easily read the employees' bank details because they do not have the right decryption key needed to decrypt and read the information [1]. Encryption converts normal information into a jumble that cannot be understood by anyone unless they possess the correct decryption key [2].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12268.6
+    },
+    {
+      "id": "q006",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The term that describes using different layers of security to better protect a system is \"Defense in Depth\" [4].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12397.6
+    },
+    {
+      "id": "q007",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "Based on the provided documents, the limitations are:\n\n* **Firewall:** While the documents state that a firewall monitors incoming and outgoing network traffic and blocks unauthorized access, they specifically note regarding security solutions in general that they cannot prevent every cyber attack [1][3].\n* **Access controls:** If employees share their passwords or if someone steals their login details, unauthorized people can still gain access to the system [3].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12195.6
+    },
+    {
+      "id": "q008",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 6007.8
+    },
+    {
+      "id": "q009",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "According to the provided sources, the purposes listed as examples of fair use are teaching, criticism, comment, news reporting, scholarship, and research [4].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12000.1
+    },
+    {
+      "id": "q010",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "No, an educational purpose alone does not make copying software fair [4]. Fair use is a balancing test where all four factors must be weighed together, and teaching only affects the first factor (the purpose) [4]. A use can be educational and still fail if too much is copied or if the copy harms the market [4].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12311.7
+    },
+    {
+      "id": "q011",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "Based on the provided documents, Instructor A has a strong claim and the use is considered fair use [1][3]. The factors that favor fair use for Instructor A are:\n\n* **Factor 1 (Purpose and character of the use):** The use is educational, non-commercial, and close to transformative because the code is copied to explain a programming technique rather than to let students run or distribute it [1]. \n* **Factor 3 (Amount and substantiality of the portion used):** Only selected sections are copied, restricted to what is needed to explain the technique, which is a small amount fitting the teaching purpose [2].\n* **Factor 4 (Market effect):** This factor also favors fair use for Instructor A [3].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12119.3
+    },
+    {
+      "id": "q012",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "Instructor B's use is unlikely to be fair because the copying of almost the whole work, the purpose, and the market harm all point toward infringement [2]. Additionally, Instructor B's course pack is sold for profit (commercial distribution), and teaching alone cannot save the use if too much is copied or if it harms the market [2].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12170.8
+    },
+    {
+      "id": "q013",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The assignment cites the following two court cases about copy shops making course packs:\n\n1. Basic Books v. Kinko's [1]\n2. Princeton University Press v. Michigan Document Services [1]",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12133.8
+    },
+    {
+      "id": "q014",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 6011.2
+    },
+    {
+      "id": "q015",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "For the nature of the copyrighted work (Factor 2), the assignment rates it as usually neutral or slightly favoring the owner [1][2][4]. \n\nThis is because software is mostly functional, which allows for more room for fair use, but the code also contains creative parts\u2014such as its structure and the way it is written\u2014which means it still receives copyright protection [1][4].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12078.8
+    },
+    {
+      "id": "q016",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "For Instructor A, the only risk is if the small portion of the program that is copied happens to be the \"heart\" of the program, because even a small portion can weigh against fair use if it is considered the most important part [1][4].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12493.4
+    },
+    {
+      "id": "q017",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The author will complete at least 15 Python programming exercises by 28 February 2027 [2][3].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12098.3
+    },
+    {
+      "id": "q018",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The author plans to practise Python exercises covering variables, data types, conditional statements, loops, functions, lists, and dictionaries [2][3]. The author plans to practise coding for at least three hours per week [1][2].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 11809.9
+    },
+    {
+      "id": "q019",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "For the practical goal, the author suggests beginner-friendly projects such as an expense tracker, a quiz application, or a task manager [2].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 11874.0
+    },
+    {
+      "id": "q020",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The author plans to complete at least four presentations by 30 April 2027 [1][2].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 11664.2
+    },
+    {
+      "id": "q021",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 5880.2
+    },
+    {
+      "id": "q022",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The skill that involves organizing tasks and meeting deadlines is Time Management [3].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 11867.7
+    },
+    {
+      "id": "q023",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The success criteria for the communication and presentation skills goal are to complete four presentations and demonstrate improvement in confidence, clarity, and professional communication [3].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12428.8
+    },
+    {
+      "id": "q024",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "refused": false,
+      "answer": "The author aims to become a skilled, confident, and responsible professional who is prepared for future career opportunities [1], and who can contribute positively to an organization [5].",
+      "faithful": true,
+      "correct": true,
+      "latency_ms": 12324.6
+    },
+    {
+      "id": "q025",
+      "type": "unanswerable",
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 5766.9
+    },
+    {
+      "id": "q026",
+      "type": "unanswerable",
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 6013.5
+    },
+    {
+      "id": "q027",
+      "type": "unanswerable",
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 5976.6
+    },
+    {
+      "id": "q028",
+      "type": "unanswerable",
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 5810.9
+    },
+    {
+      "id": "q029",
+      "type": "unanswerable",
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 6095.9
+    },
+    {
+      "id": "q030",
+      "type": "unanswerable",
+      "refused": true,
+      "answer": "I could not find this in the uploaded documents.",
+      "latency_ms": 5896.8
+    }
+  ]
+}

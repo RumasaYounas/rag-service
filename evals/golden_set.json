@@ -1,0 +1,332 @@
+[
+  {
+    "id": "q001",
+    "type": "answerable",
+    "question": "What does a firewall monitor?",
+    "relevant": [
+      {
+        "file_name": "Assignment_on_Professional_Practice.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "A firewall monitors incoming and outgoing network traffic."
+  },
+  {
+    "id": "q002",
+    "type": "reworded",
+    "question": "Why might antivirus software fail to stop a brand-new virus?",
+    "relevant": [
+      {
+        "file_name": "Assignment_on_Professional_Practice.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Antivirus may not be able to detect new or unknown viruses."
+  },
+  {
+    "id": "q003",
+    "type": "answerable",
+    "question": "What does an Intrusion Prevention System do when it finds a harmful activity?",
+    "relevant": [
+      {
+        "file_name": "Assignment_on_Professional_Practice.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "It can automatically stop any activity that might damage the company's system."
+  },
+  {
+    "id": "q004",
+    "type": "multipart",
+    "question": "What is the purpose of access control, and what example does the assignment give for financial data?",
+    "relevant": [
+      {
+        "file_name": "Assignment_on_Professional_Practice.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Access control grants specific individuals permission to specific data. Only authorized finance employees may access salary and financial information."
+  },
+  {
+    "id": "q005",
+    "type": "answerable",
+    "question": "If someone steals an encrypted company database, why can't they easily read employees' bank details?",
+    "relevant": [
+      {
+        "file_name": "Assignment_on_Professional_Practice.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "They do not have the correct decryption key, so the data stays unreadable."
+  },
+  {
+    "id": "q006",
+    "type": "reworded",
+    "question": "What term describes using several layers of security instead of one tool?",
+    "relevant": [
+      {
+        "file_name": "Assignment_on_Professional_Practice.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Defense in Depth."
+  },
+  {
+    "id": "q007",
+    "type": "multipart",
+    "question": "Why can't a firewall stop every threat, and what limitation does the assignment give for access controls?",
+    "relevant": [
+      {
+        "file_name": "Assignment_on_Professional_Practice.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "A firewall does not stop every virus or insider threat. Access controls fail if employees share passwords or someone steals their login details."
+  },
+  {
+    "id": "q008",
+    "type": "answerable",
+    "question": "What limitation does the assignment give for encryption?",
+    "relevant": [
+      {
+        "file_name": "Assignment_on_Professional_Practice.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Encryption keeps data unreadable to outsiders, but it cannot prevent someone with a compromised account from deleting or accessing data."
+  },
+  {
+    "id": "q009",
+    "type": "answerable",
+    "question": "Which purposes does the assignment list as examples of fair use?",
+    "relevant": [
+      {
+        "file_name": "COMSATS_UNIVERSITY_ISLAMABA2.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Teaching, criticism, comment, news reporting, scholarship, and research."
+  },
+  {
+    "id": "q010",
+    "type": "reworded",
+    "question": "Does an educational purpose alone make copying software fair?",
+    "relevant": [
+      {
+        "file_name": "COMSATS_UNIVERSITY_ISLAMABA2.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "No. Fair use is decided by weighing all four factors together, and teaching affects only the first factor."
+  },
+  {
+    "id": "q011",
+    "type": "multipart",
+    "question": "What conclusion does the assignment reach for Instructor A, and which factors support it?",
+    "relevant": [
+      {
+        "file_name": "COMSATS_UNIVERSITY_ISLAMABA2.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Instructor A's use is likely fair use. Three factors favor fair use and one is neutral."
+  },
+  {
+    "id": "q012",
+    "type": "answerable",
+    "question": "Why does the assignment say Instructor B's use is unlikely to be fair?",
+    "relevant": [
+      {
+        "file_name": "COMSATS_UNIVERSITY_ISLAMABA2.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "The course pack is sold commercially, copies nearly the whole program, and can replace the original in the market."
+  },
+  {
+    "id": "q013",
+    "type": "reworded",
+    "question": "Which two court cases does the assignment cite about copy shops making course packs?",
+    "relevant": [
+      {
+        "file_name": "COMSATS_UNIVERSITY_ISLAMABA2.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Basic Books v. Kinko's and Princeton University Press v. Michigan Document Services."
+  },
+  {
+    "id": "q014",
+    "type": "answerable",
+    "question": "What does the assignment say courts often treat as the most important fair-use factor?",
+    "relevant": [
+      {
+        "file_name": "COMSATS_UNIVERSITY_ISLAMABA2.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "The effect of the use on the market value of the work."
+  },
+  {
+    "id": "q015",
+    "type": "multipart",
+    "question": "How does the assignment rate the nature of the copyrighted work for software, and why?",
+    "relevant": [
+      {
+        "file_name": "COMSATS_UNIVERSITY_ISLAMABA2.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "It is neutral or slightly favors the owner, because software is mostly functional but still has creative expression."
+  },
+  {
+    "id": "q016",
+    "type": "reworded",
+    "question": "What risk does the assignment mention for Instructor A even though the use is small?",
+    "relevant": [
+      {
+        "file_name": "COMSATS_UNIVERSITY_ISLAMABA2.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "If the copied part is the heart of the program, even a small portion can weigh against fair use."
+  },
+  {
+    "id": "q017",
+    "type": "answerable",
+    "question": "By what date will the author complete 15 Python exercises?",
+    "relevant": [
+      {
+        "file_name": "Rumasa_Younas_PD_assignment.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "28 February 2027."
+  },
+  {
+    "id": "q018",
+    "type": "multipart",
+    "question": "Which Python topics does the author plan to practise, and how many hours per week?",
+    "relevant": [
+      {
+        "file_name": "Rumasa_Younas_PD_assignment.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Variables, data types, conditional statements, loops, functions, lists, and dictionaries, with three hours of practice per week."
+  },
+  {
+    "id": "q019",
+    "type": "reworded",
+    "question": "What kinds of beginner project does the author suggest for the practical goal?",
+    "relevant": [
+      {
+        "file_name": "Rumasa_Younas_PD_assignment.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "An expense tracker, a quiz application, or a task manager."
+  },
+  {
+    "id": "q020",
+    "type": "answerable",
+    "question": "How many presentations does the author plan to complete, and by when?",
+    "relevant": [
+      {
+        "file_name": "Rumasa_Younas_PD_assignment.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Four presentations by 30 April 2027."
+  },
+  {
+    "id": "q021",
+    "type": "reworded",
+    "question": "How often does the author plan to review their progress?",
+    "relevant": [
+      {
+        "file_name": "Rumasa_Younas_PD_assignment.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "At the end of each month."
+  },
+  {
+    "id": "q022",
+    "type": "answerable",
+    "question": "Which skill involves organizing tasks and meeting deadlines?",
+    "relevant": [
+      {
+        "file_name": "Rumasa_Younas_PD_assignment.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Time Management."
+  },
+  {
+    "id": "q023",
+    "type": "multipart",
+    "question": "What are the success criteria for the communication goal?",
+    "relevant": [
+      {
+        "file_name": "Rumasa_Younas_PD_assignment.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "Complete four presentations and demonstrate improvement in confidence, clarity, and professional communication."
+  },
+  {
+    "id": "q024",
+    "type": "reworded",
+    "question": "What kind of professional does the author want to become?",
+    "relevant": [
+      {
+        "file_name": "Rumasa_Younas_PD_assignment.docx",
+        "page": null
+      }
+    ],
+    "reference_answer": "A confident and responsible professional who can contribute positively to an organization."
+  },
+  {
+    "id": "q025",
+    "type": "unanswerable",
+    "question": "What is the maximum copyright term for software in Pakistan?",
+    "relevant": [],
+    "reference_answer": "Not covered by the documents."
+  },
+  {
+    "id": "q026",
+    "type": "unanswerable",
+    "question": "What is the monthly price of a commercial antivirus subscription?",
+    "relevant": [],
+    "reference_answer": "Not covered by the documents."
+  },
+  {
+    "id": "q027",
+    "type": "unanswerable",
+    "question": "What passing grade is required in the Professional Practices course?",
+    "relevant": [],
+    "reference_answer": "Not covered by the documents."
+  },
+  {
+    "id": "q028",
+    "type": "unanswerable",
+    "question": "Which programming language does the Professional Practices course teach?",
+    "relevant": [],
+    "reference_answer": "Not covered by the documents."
+  },
+  {
+    "id": "q029",
+    "type": "unanswerable",
+    "question": "What salary does the author expect after graduating?",
+    "relevant": [],
+    "reference_answer": "Not covered by the documents."
+  },
+  {
+    "id": "q030",
+    "type": "unanswerable",
+    "question": "Which cloud provider should a company choose for its database?",
+    "relevant": [],
+    "reference_answer": "Not covered by the documents."
+  }
+]

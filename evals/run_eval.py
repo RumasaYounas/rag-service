@@ -67,13 +67,13 @@ async def build_index(corpus: Path, chunk_size: int, overlap: int, workdir: Path
 
 async def judge(question: str, reference: str, hits: list[ChunkHit], answer: str) -> dict:
     sources = "\n".join(f"[{i}] {h.text}" for i, h in enumerate(hits, start=1))
-    msg = await get_client().messages.create(
+    msg = await get_client().chat.completions.create(
         model=get_settings().llm_model,
         max_tokens=60,
         messages=[{"role": "user", "content": JUDGE_PROMPT.format(
             question=question, reference=reference, sources=sources, answer=answer)}],
     )
-    text = msg.content[0].text
+    text = msg.choices[0].message.content
     return json.loads(text[text.index("{"): text.rindex("}") + 1])
 
 
@@ -111,11 +111,13 @@ async def main() -> None:
 
             if args.judge:
                 usable = [h for h in all_hits if h.score >= settings.similarity_threshold]
+                await asyncio.sleep(5)
                 raw = await generate_answer(item["question"], usable)
                 answer = check_output(raw, len(usable), [], REFUSAL)
                 row["refused"] = answer == REFUSAL
                 row["answer"] = answer
                 if item["type"] != "unanswerable" and not row["refused"]:
+                    await asyncio.sleep(5)
                     verdict = await judge(item["question"], item["reference_answer"], usable, answer)
                     row.update(faithful=bool(verdict["faithful"]), correct=bool(verdict["correct"]))
 
