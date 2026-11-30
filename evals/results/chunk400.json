@@ -1,0 +1,244 @@
+{
+  "tag": "chunk400",
+  "config": {
+    "chunk_size": 400,
+    "chunk_overlap": 60,
+    "k": 5,
+    "similarity_threshold": 0.25,
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "llm_model": null
+  },
+  "summary": {
+    "n_questions": 30,
+    "n_answerable": 24,
+    "n_unanswerable": 6,
+    "hit_at_k": 1.0,
+    "recall_at_k": 1.0,
+    "mrr": 1.0,
+    "latency_ms_median": 24.1367
+  },
+  "rows": [
+    {
+      "id": "q001",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 25.8
+    },
+    {
+      "id": "q002",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 24.9
+    },
+    {
+      "id": "q003",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 19.7
+    },
+    {
+      "id": "q004",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 25.5
+    },
+    {
+      "id": "q005",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 30.7
+    },
+    {
+      "id": "q006",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 26.3
+    },
+    {
+      "id": "q007",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 25.3
+    },
+    {
+      "id": "q008",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 19.6
+    },
+    {
+      "id": "q009",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 26.9
+    },
+    {
+      "id": "q010",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 20.3
+    },
+    {
+      "id": "q011",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 23.1
+    },
+    {
+      "id": "q012",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 22.2
+    },
+    {
+      "id": "q013",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 23.0
+    },
+    {
+      "id": "q014",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 26.8
+    },
+    {
+      "id": "q015",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 22.3
+    },
+    {
+      "id": "q016",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 27.8
+    },
+    {
+      "id": "q017",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 31.9
+    },
+    {
+      "id": "q018",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 34.6
+    },
+    {
+      "id": "q019",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 25.4
+    },
+    {
+      "id": "q020",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 26.3
+    },
+    {
+      "id": "q021",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 25.0
+    },
+    {
+      "id": "q022",
+      "type": "answerable",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 21.8
+    },
+    {
+      "id": "q023",
+      "type": "multipart",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 19.6
+    },
+    {
+      "id": "q024",
+      "type": "reworded",
+      "hit": 1.0,
+      "recall": 1.0,
+      "rr": 1.0,
+      "latency_ms": 20.8
+    },
+    {
+      "id": "q025",
+      "type": "unanswerable",
+      "latency_ms": 20.3
+    },
+    {
+      "id": "q026",
+      "type": "unanswerable",
+      "latency_ms": 20.9
+    },
+    {
+      "id": "q027",
+      "type": "unanswerable",
+      "latency_ms": 22.9
+    },
+    {
+      "id": "q028",
+      "type": "unanswerable",
+      "latency_ms": 21.4
+    },
+    {
+      "id": "q029",
+      "type": "unanswerable",
+      "latency_ms": 20.2
+    },
+    {
+      "id": "q030",
+      "type": "unanswerable",
+      "latency_ms": 22.8
+    }
+  ]
+}
