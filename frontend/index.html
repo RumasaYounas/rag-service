@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document Q&amp;A</title>
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1>Document Q&amp;A</h1>
+    <span class="subtitle">Answers come only from your uploaded documents, with citations</span>
+  </header>
+
+  <main class="layout">
+    <section class="card">
+      <h2>1. Upload documents</h2>
+      <form id="upload-form" class="row">
+        <input type="file" id="file-input" accept=".pdf,.docx" aria-label="Choose a PDF or DOCX file">
+        <button type="submit">Upload</button>
+      </form>
+      <p id="upload-status" class="status" role="status"></p>
+
+      <h3>Your documents</h3>
+      <ul id="doc-list" class="doc-list">
+        <li class="muted">Loading…</li>
+      </ul>
+    </section>
+
+    <section class="card">
+      <h2>2. Ask a question</h2>
+      <form id="ask-form">
+        <textarea id="question" rows="3" placeholder="e.g. What is the refund window?"></textarea>
+        <div class="row">
+          <button type="submit">Ask</button>
+        </div>
+      </form>
+      <p id="ask-status" class="status" role="status"></p>
+
+      <div id="answer" class="answer hidden">
+        <div class="answer-header">
+          <h3>Answer</h3>
+          <span id="refused-badge" class="badge warn hidden">Not found in documents</span>
+        </div>
+        <p id="answer-text"></p>
+        <h4>Citations</h4>
+        <ol id="citations" class="citations"></ol>
+      </div>
+
+      <div id="chunks" class="chunks hidden">
+        <h3>Retrieved chunks <span id="chunk-count" class="badge"></span></h3>
+        <p class="muted small">Chunks scoring at or above the similarity threshold. Score is cosine similarity, from 0 to 1.</p>
+        <div id="chunk-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "q001",
+    "type": "answerable",
+    "question": "How many days do customers have to return an item?",
+    "relevant": [{"file_name": "returns_policy.pdf", "page": 2}],
+    "reference_answer": "Customers have 30 days from delivery to return an item."
+  },
+  {
+    "id": "q002",
+    "type": "unanswerable",
+    "question": "What is the CEO's favourite colour?",
+    "relevant": [],
+    "reference_answer": null
+  }
+]

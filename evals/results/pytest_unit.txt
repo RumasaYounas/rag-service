@@ -1,0 +1,18 @@
+============================= test session starts =============================
+platform win32 -- Python 3.12.0, pytest-8.3.3, pluggy-1.7.0
+rootdir: C:\Users\USER\rag-service\rag-service
+configfile: pytest.ini
+plugins: anyio-4.16.0
+collected 24 items / 1 deselected / 23 selected
+
+tests\test_api.py .......                                                [ 30%]
+tests\test_chunker.py ...                                                [ 43%]
+tests\test_guardrails.py .............                                   [100%]
+
+============================== warnings summary ===============================
+..\.venv\Lib\site-packages\starlette\testclient.py:36
+  C:\Users\USER\rag-service\.venv\Lib\site-packages\starlette\testclient.py:36: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================ 23 passed, 1 deselected, 1 warning in 16.99s =================
